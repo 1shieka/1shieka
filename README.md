@@ -4,7 +4,7 @@
 
 <div align="center">
 
-# Vanshika
+# Vanshika Rawat
 
 ### Building products, securing systems, and exploring the future of technology.
 
@@ -52,7 +52,6 @@ and Entrepreneurship.
 ```yaml
 building:
   - AI-Powered Products
-  - Cyber Crime Assistant
   - Security Research
   - Intelligent Automation Systems
 
