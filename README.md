@@ -3,9 +3,6 @@
 </p>
 
 <div align="center">
-
-# Vanshika Rawat
-
 ### Building products, securing systems, and exploring the future of technology.
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=900&lines=Cybersecurity;Artificial+Intelligence;Product+Development;Technology+%26+Business;Building+Things+That+Matter"/>
@@ -25,7 +22,6 @@ Focus Areas:
 - Cybersecurity
 - Artificial Intelligence
 - Product Development
-- Entrepreneurship
 
 Currently building:
 Products that solve real-world problems.
