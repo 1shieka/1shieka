@@ -102,16 +102,6 @@ exploring:
 
 ---
 
-## Contribution Snake
-
-<p align="center">
-
-<img src="https://github.com/1shieka/1shieka/blob/output/github-contribution-grid-snake-dark.svg"/>
-
-</p>
-
----
-
 ## Featured Projects
 
 <table>
@@ -159,17 +149,6 @@ Creating products at the intersection of technology, AI, and business.
 
 ---
 
-## Connect
-
-<p align="center">
-
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
-</p>
-
----
 
 <div align="center">
 
