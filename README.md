@@ -1,167 +1,151 @@
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:0D1117,100:00FF41&text=Vanshika%20Rawat&fontColor=00FF41&fontSize=55&animation=fadeIn&fontAlignY=38&desc=Business%20•%20Technology%20•%20Cybersecurity%20•%20AI&descAlignY=58"/>
-</p>
+::: {align="center"}
+`<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:120014,45:8A145C,100:FF4FA3&text=VANSHIKA%20RAWAT&fontColor=FFF5FB&fontSize=42&fontAlignY=38&desc=building%20systems%20%7C%20exploring%20security&descAlignY=60&descSize=15&animation=fadeIn" width="100%" />`{=html}
 
-<div align="center">
-### Building products, securing systems, and exploring the future of technology.
+`<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=FF70B8&center=true&vCenter=true&width=650&lines=Co-founder+%40+EMMI;Technical+Lead+%40+Unisage;Building+AI-powered+products;Exploring+AI+security+%26+application+security" alt="Typing introduction" />`{=html}
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=900&lines=Cybersecurity;Artificial+Intelligence;Product+Development;Technology+%26+Business;Building+Things+That+Matter"/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-FF4FA3?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oneshika/)
+[![GitHub](https://img.shields.io/badge/GitHub-171018?style=flat-square&logo=github&logoColor=FF70B8)](https://github.com/1shieka)
+[![Email](https://img.shields.io/badge/Email-8A145C?style=flat-square&logo=gmail&logoColor=white)](mailto:one.shika16@gmail.com)
+:::
 
-</div>
+------------------------------------------------------------------------
 
----
+### `$ whoami`
 
-## Terminal
+I'm a Computer Science undergraduate at **UPES**, specialising in
+**Cyber Security and Digital Forensics**. I co-founded **EMMI**, where I
+work across operations, technology and product direction. I enjoy
+understanding how systems fit together, building things hands-on, and
+investigating why they break.
 
-```bash
-$ whoami
+Currently interested in **AI systems, AI security, application security
+and product engineering**.
 
-Vanshika Rawat
+### `$ currently_building`
 
-Focus Areas:
-- Cybersecurity
-- Artificial Intelligence
-- Product Development
-
-Currently building:
-Products that solve real-world problems.
-```
-
-## Mission
-
-```bash
-$ mission
-
-Build products.
-Secure systems.
-Scale businesses.
-
-At the intersection of
-Technology, AI, Cybersecurity,
-and Entrepreneurship.
-```
-
----
-
-## Current Focus
-
-```yaml
-building:
-  - AI-Powered Products
-  - Security Research
-  - Intelligent Automation Systems
-
-exploring:
-  - Offensive Security
-  - AI Applications
-  - Product Strategy
-  - Startup Ecosystems
-```
-
----
-
-## Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,cpp,linux,git,github,mysql,docker,fastapi,tensorflow,vscode" />
-
-</div>
-
----
-
-## GitHub Analytics
-
-<p align="center">
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=1shieka&show_icons=true&theme=chartreuse-dark&hide_border=true"/>
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=1shieka&layout=compact&theme=chartreuse-dark&hide_border=true"/>
-
-</p>
-
----
-
-## Contribution Streak
-
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=1shieka&theme=chartreuse-dark&hide_border=true"/>
-
-</p>
-
----
-
-## Activity Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=1shieka&theme=github-dark&hide_border=true&bg_color=0D1117&color=00FF41&line=00FF41&point=FFFFFF"/>
-
-</p>
-
----
-
-## Featured Projects
-
+```{=html}
 <table>
+```
+```{=html}
 <tr>
+```
+```{=html}
+<td width="50%" valign="top">
+```
+**[EMMI](#)** · *Co-founder*
 
-<td width="50%">
+An AI-powered personal intelligence assistant exploring memory, context,
+reasoning, planning and privacy-aware assistance.
 
-### 🛡 Cyber Crime Assistant
+`AI` `Memory Architecture` `Personalisation`
 
-AI-assisted investigation support and evidence guidance for cybercrime workflows.
-
+```{=html}
 </td>
+```
+```{=html}
+<td width="50%" valign="top">
+```
+**[CyberScope](https://github.com/1shieka/CyberScope)**
 
-<td width="50%">
+A deterministic static-analysis prototype that discovers application
+components and maps their relationships into an interactive
+attack-surface graph.
 
-### 🤖 AI Systems
+`Python` `AST` `Tree-sitter` `Cytoscape.js`
 
-Building intelligent systems powered by computer vision and automation.
-
+```{=html}
 </td>
-
+```
+```{=html}
 </tr>
-
+```
+```{=html}
 <tr>
+```
+```{=html}
+<td width="50%" valign="top">
+```
+**[Unisage](https://github.com/unisage-git/unisage)** · *Technical Lead*
 
-<td width="50%">
+A student-focused academic preparation platform. Worked on Django
+services, REST APIs, PostgreSQL, Razorpay integration and production
+operations.
 
-### 🔍 Security Research
+`Django` `PostgreSQL` `Razorpay` `AWS`
 
-Exploring web security, vulnerabilities, and secure application development.
-
+```{=html}
 </td>
+```
+```{=html}
+<td width="50%" valign="top">
+```
+**CIRA --- Cyber Incident Response Assistant**
 
-<td width="50%">
+An AI-assisted incident-response application combining LLM-based
+incident classification, structured playbooks and rule-based
+verification, with PDF case reports.
 
-### 🚀 Product Experiments
+`Python` `LLM Classification` `Playbooks`
 
-Creating products at the intersection of technology, AI, and business.
-
+```{=html}
 </td>
-
+```
+```{=html}
 </tr>
-
+```
+```{=html}
 </table>
+```
+### `$ research_interests`
 
----
+-   **AI agent security:** task-scoped authorisation and multi-step
+    prompt injection.
+-   **Privacy-aware AI:** personalisation, memory and responsible
+    handling of user context.
+-   **Application security:** attack-surface discovery, static analysis
+    and secure system design.
 
+### `$ tech_stack`
 
-<div align="center">
+**Languages**
 
-### Business × Technology × Cybersecurity × AI
+![Python](https://img.shields.io/badge/Python-171018?style=flat-square&logo=python&logoColor=FF70B8)
+![Java](https://img.shields.io/badge/Java-171018?style=flat-square&logo=openjdk&logoColor=FF70B8)
+![C](https://img.shields.io/badge/C-171018?style=flat-square&logo=c&logoColor=FF70B8)
+![C++](https://img.shields.io/badge/C%2B%2B-171018?style=flat-square&logo=cplusplus&logoColor=FF70B8)
+![SQL](https://img.shields.io/badge/SQL-171018?style=flat-square&logo=postgresql&logoColor=FF70B8)
+![JavaScript](https://img.shields.io/badge/JavaScript-171018?style=flat-square&logo=javascript&logoColor=FF70B8)
 
-Building today. Learning continuously. Scaling tomorrow.
+**Backend, data & infrastructure**
 
-</div>
+![Django](https://img.shields.io/badge/Django-171018?style=flat-square&logo=django&logoColor=FF70B8)
+![FastAPI](https://img.shields.io/badge/FastAPI-171018?style=flat-square&logo=fastapi&logoColor=FF70B8)
+![React](https://img.shields.io/badge/React-171018?style=flat-square&logo=react&logoColor=FF70B8)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-171018?style=flat-square&logo=postgresql&logoColor=FF70B8)
+![MySQL](https://img.shields.io/badge/MySQL-171018?style=flat-square&logo=mysql&logoColor=FF70B8)
+![MongoDB](https://img.shields.io/badge/MongoDB-171018?style=flat-square&logo=mongodb&logoColor=FF70B8)
+![AWS](https://img.shields.io/badge/AWS-171018?style=flat-square&logo=amazonaws&logoColor=FF70B8)
+![Linux](https://img.shields.io/badge/Linux-171018?style=flat-square&logo=linux&logoColor=FF70B8)
+![Git](https://img.shields.io/badge/Git-171018?style=flat-square&logo=git&logoColor=FF70B8)
 
-<br>
+**Security & analysis**
 
-<p align="center">
+`Nmap` · `Burp Suite` · `Wireshark` · `Nessus` · `Kali Linux` ·
+`Static Analysis` · `RAG` · `Python Data Analysis`
 
-<img src="https://komarev.com/ghpvc/?username=1shieka&color=00ff41&style=for-the-badge"/>
+  
+### `$ github_activity`
 
-</p>
+::: {align="center"}
+`<img height="160" src="https://github-readme-stats.vercel.app/api?username=1shieka&show_icons=true&hide_border=true&bg_color=0D0710&title_color=FF70B8&icon_color=FF4FA3&text_color=F5EAF2&ring_color=FF4FA3" alt="GitHub statistics" />`{=html}
+`<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=1shieka&layout=compact&hide_border=true&bg_color=0D0710&title_color=FF70B8&text_color=F5EAF2" alt="Most used languages" />`{=html}
+
+`<img src="https://streak-stats.demolab.com?user=1shieka&hide_border=true&background=0D0710&ring=FF4FA3&fire=FF70B8&currStreakLabel=FF70B8&sideLabels=F5EAF2&currStreakNum=F5EAF2&sideNums=F5EAF2&dates=B8A1C9" alt="GitHub contribution streak" />`{=html}
+:::
+
+------------------------------------------------------------------------
+
+::: {align="center"}
+`<sub>`{=html}`<code>`{=html}stay curious · build thoughtfully ·
+question the system`</code>`{=html}`</sub>`{=html}
+:::
