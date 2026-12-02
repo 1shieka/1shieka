@@ -12,48 +12,49 @@
 
 ---
 
+---
+
 ### `$ whoami`
 
-I'm a Computer Science undergraduate at **UPES**, specialising in **Cyber Security and Digital Forensics**. I co-founded **EMMI**, where I work across operations, technology and product direction. I enjoy understanding how systems fit together, building things hands-on, and investigating why they break.
+I'm a Computer Science undergraduate at **UPES**, specialising in **Cyber Security and Digital Forensics**. I'm a **Co-Founder of EMMI**, working across operations, technology and product development. I enjoy building systems, understanding how they work, and figuring out why they break.
 
-Currently interested in **AI systems, AI security, application security and product engineering**.
+Currently exploring **AI systems, AI security and application security**.
 
-### `$ currently_building`
+### `$ work_experience`
 
-**[01] EMMI** · *Co-founder*
+**Operations Executive · EMMI**  
+Co-founder working across company operations, technology, product direction and startup execution.
 
-An AI-powered personal intelligence assistant exploring memory, context, reasoning, planning and privacy-aware assistance.
+**Technical Lead · Unisage**  
+Led technical execution across backend services, APIs, database functionality, payment integration and production operations.
 
-`AI` `Memory Architecture` `Personalisation`
+**Cybersecurity Intern · Gurgaon Police**  
+Worked on CIRA, an AI-assisted cyber incident response application using LLM classification, structured playbooks and rule-based verification.
 
-**[02] [CyberScope](https://github.com/1shieka/CyberScope)**
+**Cybersecurity Intern · Binary Keeda**  
+Worked on open-port and exposure assessments, Nessus findings, API-key security reviews, cloud-security assessments and OSINT investigations.
 
-A deterministic static-analysis prototype that discovers application components and maps their relationships into an interactive attack-surface graph.
+### `$ selected_projects`
 
-`Python` `AST` `Tree-sitter` `Cytoscape.js`
+**[CyberScope](https://github.com/1shieka/CyberScope)**  
+A deterministic static-analysis tool that discovers application components and maps their relationships into an interactive attack-surface graph.  
+`Python` `AST` `Tree-sitter` `FastAPI` `Cytoscape.js`
 
-**[03] [Unisage](https://github.com/unisage-git/unisage)** · *Technical Lead*
+**EMMI**  
+An AI-powered personal intelligence assistant. Designed a conceptual architecture covering memory pipelines, hybrid retrieval, context assembly, reasoning, task planning, scheduling and privacy-aware processing.  
+`AI` `Memory Architecture` `Retrieval` `Privacy`
 
-A student-focused academic preparation platform. Worked on Django services, REST APIs, PostgreSQL, Razorpay integration and production operations.
-
+**[Unisage](https://github.com/unisage-git/unisage)**  
+A student-focused academic preparation platform. Worked on Django backend services, REST APIs, PostgreSQL, Razorpay payment verification and production deployment.  
 `Django` `PostgreSQL` `Razorpay` `AWS`
 
-**[04] CIRA — Cyber Incident Response Assistant**
-
-An AI-assisted incident-response application combining LLM-based incident classification, structured playbooks and rule-based verification, with PDF case reports.
-
-`Python` `LLM Classification` `Playbooks`
-
-### `$ research_interests`
-
-- **AI agent security:** task-scoped authorisation and multi-step prompt injection.
-- **Privacy-aware AI:** personalisation, memory and responsible handling of user context.
-- **Application security:** attack-surface discovery, static analysis and secure system design.
+**CIRA · Cyber Incident Response Assistant**  
+An AI-assisted incident response application combining LLM-based incident classification, structured response playbooks, rule-based verification and PDF case reports. Also worked with real datasets using Python scripts, analysis and visualisations.  
+`Python` `LLMs` `Data Analysis`
 
 ### `$ tech_stack`
 
-**Languages**
-
+**Languages**  
 ![Python](https://img.shields.io/badge/Python-171018?style=flat-square&logo=python&logoColor=FF70B8)
 ![Java](https://img.shields.io/badge/Java-171018?style=flat-square&logo=openjdk&logoColor=FF70B8)
 ![C](https://img.shields.io/badge/C-171018?style=flat-square&logo=c&logoColor=FF70B8)
@@ -61,8 +62,7 @@ An AI-assisted incident-response application combining LLM-based incident classi
 ![SQL](https://img.shields.io/badge/SQL-171018?style=flat-square&logo=postgresql&logoColor=FF70B8)
 ![JavaScript](https://img.shields.io/badge/JavaScript-171018?style=flat-square&logo=javascript&logoColor=FF70B8)
 
-**Backend, data & infrastructure**
-
+**Frameworks, databases & tools**  
 ![Django](https://img.shields.io/badge/Django-171018?style=flat-square&logo=django&logoColor=FF70B8)
 ![FastAPI](https://img.shields.io/badge/FastAPI-171018?style=flat-square&logo=fastapi&logoColor=FF70B8)
 ![React](https://img.shields.io/badge/React-171018?style=flat-square&logo=react&logoColor=FF70B8)
@@ -73,30 +73,16 @@ An AI-assisted incident-response application combining LLM-based incident classi
 ![Linux](https://img.shields.io/badge/Linux-171018?style=flat-square&logo=linux&logoColor=FF70B8)
 ![Git](https://img.shields.io/badge/Git-171018?style=flat-square&logo=git&logoColor=FF70B8)
 
-**Security & analysis**
-
-`Nmap` · `Burp Suite` · `Wireshark` · `Nessus` · `Kali Linux` · `Static Analysis` · `RAG` · `Python Data Analysis`
-
-### `$ a_few_things`
-
-- Runner-up, **Design-a-thon**; Top 5, **Innov-a-thon**.
-- Semi-finalist, **Vultr Cloud Innovate Hackathon**.
-- **SheFi Scholar**; participant at IIT Roorkee E-Summit and Startup Mahakumbh.
-
-### `$ github_activity`
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=1shieka&show_icons=true&hide_border=true&bg_color=0D0710&title_color=FF70B8&icon_color=FF4FA3&text_color=F5EAF2&ring_color=FF4FA3" alt="GitHub statistics" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=1shieka&layout=compact&hide_border=true&bg_color=0D0710&title_color=FF70B8&text_color=F5EAF2" alt="Most used languages" />
-
-<img src="https://streak-stats.demolab.com?user=1shieka&hide_border=true&background=0D0710&ring=FF4FA3&fire=FF70B8&currStreakLabel=FF70B8&sideLabels=F5EAF2&currStreakNum=F5EAF2&sideNums=F5EAF2&dates=B8A1C9" alt="GitHub contribution streak" />
-
-</div>
+**Security**  
+`Nmap` · `Burp Suite` · `Wireshark` · `Nessus` · `Kali Linux` · `Static Analysis`
 
 ---
 
 <div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-FF4FA3?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oneshika/)
+[![GitHub](https://img.shields.io/badge/GitHub-171018?style=flat-square&logo=github&logoColor=FF70B8)](https://github.com/1shieka)
+[![Email](https://img.shields.io/badge/Email-8A145C?style=flat-square&logo=gmail&logoColor=white)](mailto:one.shika16@gmail.com)
 
 <sub><code>stay curious · build thoughtfully · question the system</code></sub>
 
